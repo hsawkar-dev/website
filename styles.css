@@ -34,6 +34,7 @@ img{display:block;max-width:100%}
 .disp{font-family:var(--disp);font-weight:600;letter-spacing:-.025em;line-height:1.0;color:var(--ink)}
 .d-hero{font-size:clamp(32px,4vw,54px);font-weight:650;letter-spacing:-.03em;line-height:1.08}
 .d-hero .nw{white-space:nowrap}
+.d-hero.long{font-size:clamp(30px,3.4vw,46px);text-wrap:balance}
 .d-lg{font-size:clamp(30px,4vw,52px)}
 .d-md{font-size:clamp(23px,2.6vw,33px)}
 .lede{font-size:clamp(17px,1.35vw,19px);line-height:1.62;color:var(--ink-2)}
@@ -409,6 +410,9 @@ img{display:block;max-width:100%}
 .cover a{color:var(--cobalt);text-decoration:underline;text-underline-offset:3px}
 .adv-item h4 a{color:inherit}.adv-item h4 a:hover{color:var(--cobalt)}
 .adv-item p a{color:var(--cobalt)}
+/* in-text links inside page sections were the same colour as the text around them */
+.sec .tblnote a,.sec .lede a,.sec .step p a,.sec .faq details p a,.sec .sym a{color:var(--cobalt)}
+.hero .lede a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .sugg{margin-top:22px;padding:22px 24px;border-radius:16px;background:color-mix(in srgb,var(--cobalt) 7%,#fff);border:1px solid color-mix(in srgb,var(--cobalt) 22%,#fff)}
 @media(max-width:620px){.calc{grid-template-columns:1fr 1fr}.calc .btn{grid-column:1/-1;justify-content:center}}
 

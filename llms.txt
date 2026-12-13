@@ -5,7 +5,7 @@
 ## Office
 
 - Address: 18302 Irvine Blvd, Suite 200, Tustin, CA 92780 (since October 1, 2026)
-- The former office at 720 N Tustin Ave, Suite 104, Santa Ana, CA 92705 is closed.
+- Visits moved from 720 N Tustin Ave, Suite 104, Santa Ana, CA 92705 on October 1, 2026. That Santa Ana office is still used for some tests, such as UroCuff.
 - Phone: (714) 919-8143, answered Monday to Friday, 9:00 AM to 5:00 PM
 - Fax: (949) 687-1217
 - Secure messaging (preferred): through Klara on https://www.drsawkar.com/contact.html; the new patient coordinator replies by text
@@ -28,7 +28,7 @@ Orange County, California, including Tustin, Santa Ana, Orange, Irvine, Anaheim,
 ## Procedures and volume
 
 - Aquablation: more than 250 procedures, the highest volume of any surgeon in Orange County
-- Urologist-led prostate artery embolization (PAE): about 16 procedures a month. Dr. Sawkar evaluates every patient, decides whether PAE is right, and manages all pre- and post-procedure care; an interventional radiologist performs the embolization in the practice's own outpatient lab.
+- Urologist-led prostate artery embolization (PAE): about 16 procedures a month. Dr. Sawkar evaluates every patient, decides whether PAE is right, and manages all pre- and post-procedure care; interventional radiologist Theodore Bryan, MD performs the embolization in the practice's outpatient lab in Orange, on Mondays. Consultations and follow-up are at the Tustin office.
 - Also: UroLift, Rezūm, da Vinci robotic surgery, kidney stone treatment, prostate and kidney cancer surgery, no-scalpel vasectomy, penile implants, Peyronie's disease, men's health (ED and low testosterone)
 
 ## Key pages
@@ -66,6 +66,8 @@ Orange County, California, including Tustin, Santa Ana, Orange, Irvine, Anaheim,
 
 - Aquablation recovery: https://www.drsawkar.com/aquablation-recovery.html
 - PAE recovery: https://www.drsawkar.com/pae-recovery.html
+- PAE side effects and post-PAE syndrome: https://www.drsawkar.com/pae-side-effects.html
+- How long PAE lasts, success rate by year: https://www.drsawkar.com/pae-how-long-it-lasts.html
 - UroLift recovery: https://www.drsawkar.com/urolift-recovery.html
 - Rezūm recovery: https://www.drsawkar.com/rezum-recovery.html
 
